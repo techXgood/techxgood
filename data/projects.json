@@ -54169,5 +54169,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "health",
+        "keywords": [
+            "landing",
+            "page",
+            "https",
+            "://",
+            "github",
+            "dataset",
+            "information",
+            "###",
+            "mental",
+            "health"
+        ],
+        "title": "ritik872000/Psykh-A-Mental-Health-Chatbot",
+        "description": "This repository consists of our final year project implementation i.e Psykh it's a chatbot which basically solves day to day mental health issues.",
+        "repo": "https://github.com/ritik872000/Psykh-A-Mental-Health-Chatbot",
+        "forks_count": 18,
+        "language": "HTML",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/52993692?v=4",
+        "stars": 43,
+        "last_update": "2026-07-17 10:37:10"
     }
 ]
