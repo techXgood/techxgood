@@ -54456,5 +54456,40 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "health",
+        "keywords": [
+            "biotech",
+            "equity-research",
+            "equity-research-methodology",
+            "fundamental-analysis",
+            "healthcare",
+            "healthcare-investing",
+            "investment-research",
+            "investment-research-agent",
+            "investment-research-data",
+            "investment-research-tool",
+            "medtech",
+            "compliance",
+            "portfolio",
+            "end",
+            "-->",
+            "subgraph",
+            "mon",
+            "monitor",
+            "workflow",
+            "```",
+            "mermaid"
+        ],
+        "title": "hh-health-AI/healthcare-equity",
+        "description": "Synthesis engine for buy-side healthcare equity research.",
+        "repo": "https://github.com/hh-health-AI/healthcare-equity",
+        "forks_count": 7,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/321359953?v=4",
+        "stars": 95,
+        "last_update": "2026-11-21 12:15:05"
     }
 ]
