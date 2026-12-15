@@ -54767,5 +54767,34 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "open-knowledge",
+        "keywords": [
+            "appsecurity",
+            "bugbounty",
+            "hacking",
+            "learning",
+            "pentesting",
+            "search",
+            "engines",
+            "every",
+            "security",
+            "professional",
+            "must",
+            "know",
+            "https",
+            "://",
+            "twitter"
+        ],
+        "title": "harsh-bothra/SecurityExplained",
+        "description": "SecurityExplained is a new series after the previous learning challenge series #Learn365. The aim of #SecurityExplained series is to create informational content in multiple formats and share with the community to enable knowledge creation and learning.",
+        "repo": "https://github.com/harsh-bothra/SecurityExplained",
+        "forks_count": 100,
+        "language": null,
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/66528650?v=4",
+        "stars": 549,
+        "last_update": "2026-11-19 22:25:22"
     }
 ]
