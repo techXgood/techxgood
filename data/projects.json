@@ -54799,5 +54799,61 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "agents",
+            "ai",
+            "developer-tools",
+            "jpl",
+            "llm",
+            "nasa",
+            "robotics",
+            "ros",
+            "ros2",
+            "higher",
+            "###",
+            "installation",
+            "```",
+            "bash",
+            "pip3",
+            "install",
+            "carter",
+            "youtube"
+        ],
+        "title": "nasa-jpl/rosa",
+        "description": "ROSA \ud83e\udd16 is an AI Agent designed to interact with ROS1- and ROS2-based robotics systems using natural language queries. ROSA helps robot developers inspect, diagnose, understand, and operate robots.",
+        "repo": "https://github.com/nasa-jpl/rosa",
+        "forks_count": 194,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/10360932?v=4",
+        "stars": 1709,
+        "last_update": "2026-12-14 01:44:46"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "tpu",
+            "```",
+            "bash",
+            "pip",
+            "install",
+            "upgrade",
+            "head_only",
+            "```,",
+            "head_mlp_only",
+            "conda"
+        ],
+        "title": "octo-models/octo",
+        "description": "Octo is a transformer-based robot policy trained on a diverse mix of 800k robot trajectories.",
+        "repo": "https://github.com/octo-models/octo",
+        "forks_count": 288,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/153724612?v=4",
+        "stars": 1872,
+        "last_update": "2026-12-16 09:33:43"
     }
 ]
