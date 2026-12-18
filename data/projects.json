@@ -54966,5 +54966,42 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "arduino",
+            "ble",
+            "blinker",
+            "embedded",
+            "esp32",
+            "esp8266",
+            "hardware",
+            "iot",
+            "mqtt",
+            "nbiot",
+            "websockets",
+            "wifi",
+            "wifiduino",
+            "\u6211\u4eec\u901a\u5e38\u662f\u4ece",
+            "blink",
+            "\u70b9\u4eae\u4e00\u9897led\u5f00\u59cb\u7684",
+            "\u6211\u4eec\u628a",
+            "\u5f53\u4f5c\u786c\u4ef6\u5f00\u53d1\u7b2c\u4e00\u8bfe\u7684",
+            "hello",
+            "world",
+            "\u6211\u4eec\u671f\u671b\u505a\u50cf",
+            "\u70b9\u4eae\u4e00\u9897led",
+            "\u90a3\u6837\u7b80\u5355\u7684\u7269\u8054\u7f51\u89e3\u51b3\u65b9\u6848"
+        ],
+        "title": "blinker-iot/blinker-library",
+        "description": "An IoT Solution,Blinker library for embedded hardware. Works with Arduino R4, ESP32.",
+        "repo": "https://github.com/blinker-iot/blinker-library",
+        "forks_count": 233,
+        "language": "C++",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/37653793?v=4",
+        "stars": 5219,
+        "last_update": "2026-12-17 01:25:05"
     }
 ]
