@@ -54939,5 +54939,32 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "open-knowledge",
+        "keywords": [
+            "blockchain",
+            "ethereum",
+            "privacy",
+            "`~\\.",
+            "zshrc",
+            "bashrc",
+            "cshrc",
+            "etc",
+            ".).",
+            "scheduling",
+            "apis",
+            "tokio",
+            "task"
+        ],
+        "title": "hoprnet/hoprnet",
+        "description": "HOPR is an open incentivized mixnet which enables privacy-preserving point-to-point data exchange. HOPR is similar to Tor but actually private, decentralized and economically sustainable.",
+        "repo": "https://github.com/hoprnet/hoprnet",
+        "forks_count": 101,
+        "language": "Rust",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/55133542?v=4",
+        "stars": 261,
+        "last_update": "2026-12-11 21:13:13"
     }
 ]
