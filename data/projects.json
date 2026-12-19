@@ -55059,5 +55059,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "open-knowledge",
+        "keywords": [
+            "align",
+            "center",
+            "rapid",
+            "openstreetmap",
+            "slack",
+            "https",
+            "://",
+            "training",
+            "document",
+            "github"
+        ],
+        "title": "meta/Rapid",
+        "description": "The OpenStreetMap editor driven by open data, AI, and supercharged features",
+        "repo": "https://github.com/meta/Rapid",
+        "forks_count": 132,
+        "language": "JavaScript",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/69631?v=4",
+        "stars": 650,
+        "last_update": "2026-12-18 22:50:53"
     }
 ]
