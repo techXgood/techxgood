@@ -55429,5 +55429,41 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "artificial-intelligence",
+            "behavior-trees",
+            "decision-making",
+            "formation-motion",
+            "framework",
+            "gamedev",
+            "java",
+            "libgdx",
+            "movement",
+            "npc",
+            "pathfinding",
+            "state-machines",
+            "steering-behaviors",
+            "apache",
+            "license",
+            "https",
+            "://",
+            "github",
+            "contributor",
+            "agreement",
+            "jenkins",
+            "build"
+        ],
+        "title": "libgdx/gdx-ai",
+        "description": "Artificial Intelligence framework for games based on libGDX or not. Features: Steering Behaviors, Formation Motion, Pathfinding, Behavior Trees and Finite State Machines",
+        "repo": "https://github.com/libgdx/gdx-ai",
+        "forks_count": 251,
+        "language": "Java",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/509841?v=4",
+        "stars": 1304,
+        "last_update": "2026-12-12 22:41:48"
     }
 ]
