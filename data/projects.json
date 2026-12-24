@@ -55465,5 +55465,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "open-knowledge",
+        "keywords": [
+            "###",
+            "concise",
+            "guides",
+            "quick",
+            "guidance",
+            "around",
+            "open",
+            "source",
+            "software",
+            "development"
+        ],
+        "title": "ossf/wg-best-practices-os-developers",
+        "description": "The Best Practices for OSS Developers working group is dedicated to raising awareness and education of secure code best practices for open source developers.",
+        "repo": "https://github.com/ossf/wg-best-practices-os-developers",
+        "forks_count": 219,
+        "language": "JavaScript",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/67707773?v=4",
+        "stars": 1102,
+        "last_update": "2026-12-21 00:03:08"
     }
 ]
