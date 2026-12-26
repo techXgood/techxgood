@@ -55534,5 +55534,53 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "underlying",
+            "technologies",
+            "roboearth",
+            "cloud",
+            "engine",
+            "relied",
+            "robotics",
+            "http",
+            "://",
+            "www"
+        ],
+        "title": "rapyuta-robotics/rce",
+        "description": "A Cloud Robotics Platform",
+        "repo": "https://github.com/rapyuta-robotics/rce",
+        "forks_count": 45,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/5561762?v=4",
+        "stars": 94,
+        "last_update": "2026-12-19 15:10:03"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "paper",
+            "release",
+            "-------",
+            "colab",
+            "quickstart",
+            "get",
+            "started",
+            "[**[",
+            "study",
+            "]**]("
+        ],
+        "title": "ARISE-Initiative/robomimic",
+        "description": "robomimic: A Modular Framework for Robot Learning from Demonstration",
+        "repo": "https://github.com/ARISE-Initiative/robomimic",
+        "forks_count": 444,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/66855713?v=4",
+        "stars": 1631,
+        "last_update": "2026-12-24 07:58:45"
     }
 ]
