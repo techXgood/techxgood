@@ -55582,5 +55582,35 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "health",
+        "keywords": [
+            "data-visualization",
+            "deep-learning",
+            "image-segmentation",
+            "machine-learning",
+            "medical-imaging",
+            "risk-models",
+            "brain",
+            "tumor",
+            "segmentation",
+            "using",
+            "mri",
+            "https",
+            "://",
+            "github",
+            "batch",
+            "normalization"
+        ],
+        "title": "HarshShah03325/AI-for-healthcare",
+        "description": "The impact of Artificial Intelligence in improving healthcare facilities is increasing significantly. This repository provides implementation of different Deep Learning and Machine Learning techniques used in Healthcare.",
+        "repo": "https://github.com/HarshShah03325/AI-for-healthcare",
+        "forks_count": 10,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/64402716?v=4",
+        "stars": 51,
+        "last_update": "2026-10-25 20:53:37"
     }
 ]
