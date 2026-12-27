@@ -55612,5 +55612,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "environment",
+        "keywords": [
+            "questions",
+            "require",
+            "multiple",
+            "text",
+            "spans",
+            "dataset",
+            "statistics",
+            "sample",
+            "###",
+            "factoid"
+        ],
+        "title": "DataScienceUIBK/SustainableQA",
+        "description": "SustainableQA: A Comprehensive Question Answering Dataset for Corporate Sustainability and EU Taxonomy Reporting",
+        "repo": "https://github.com/DataScienceUIBK/SustainableQA",
+        "forks_count": 2,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/154631672?v=4",
+        "stars": 44,
+        "last_update": "2026-12-16 04:06:56"
     }
 ]
