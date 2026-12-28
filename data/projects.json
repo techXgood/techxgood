@@ -55636,5 +55636,38 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "ai",
+            "ai-agent",
+            "algorithmic-trading",
+            "awesome",
+            "awesome-list",
+            "llm-agents",
+            "machine-learning",
+            "quant",
+            "quantitative-finance",
+            "holistic",
+            "financial",
+            "benchmark",
+            "spanning",
+            "datasets",
+            "across",
+            "tasks",
+            "including",
+            "information",
+            "extraction"
+        ],
+        "title": "leoncuhk/awesome-quant-ai",
+        "description": "A curated list of awesome resources for quantitative investment and trading strategies focusing on artificial intelligence and machine learning applications in finance.",
+        "repo": "https://github.com/leoncuhk/awesome-quant-ai",
+        "forks_count": 182,
+        "language": "Jupyter Notebook",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/3686385?v=4",
+        "stars": 711,
+        "last_update": "2026-12-28 03:00:08"
     }
 ]
