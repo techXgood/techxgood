@@ -55632,5 +55632,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "badge",
+            "artificial",
+            "intelligence",
+            "engineer",
+            "nanodegree",
+            "https",
+            "://",
+            "www",
+            "org",
+            "###"
+        ],
+        "title": "kottans/computer-science",
+        "description": "\ud83c\udf93 Path to a free self-taught education in Computer Science!",
+        "repo": "https://github.com/kottans/computer-science",
+        "forks_count": 19,
+        "language": null,
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/6013442?v=4",
+        "stars": 170,
+        "last_update": "2026-10-03 08:26:56"
     }
 ]
