@@ -55775,5 +55775,59 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "artificial-intelligence",
+            "deeplearning",
+            "generative-ai",
+            "llm",
+            "machine-learning",
+            "multimodal",
+            "early",
+            "career",
+            "engineer",
+            "experienced",
+            "https",
+            "://",
+            "www",
+            "langchain",
+            "recently",
+            "released"
+        ],
+        "title": "ashutosh1919/genai-posts",
+        "description": "Repository contains LinkedIn posts about Generative AI knowledge sharing, learning resources and research explanations.",
+        "repo": "https://github.com/ashutosh1919/genai-posts",
+        "forks_count": 2,
+        "language": null,
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/20843596?v=4",
+        "stars": 31,
+        "last_update": "2026-08-14 09:30:03"
+    },
+    {
+        "category": "open-knowledge",
+        "keywords": [
+            "journey",
+            "\u099c\u09a8\u09cd\u09af",
+            "\u0986\u09b2\u09cd\u09b2\u09be\u09b9\u0987",
+            "\u0986\u09ae\u09be\u0995\u09c7",
+            "\u09a4\u09c8\u09b0\u09bf",
+            "\u0995\u09b0\u09c7\u099b\u09c7\u09a8",
+            "\u09af\u09c7\u0996\u09be\u09a8\u09c7",
+            "\u0986\u09ae\u09be\u09b0",
+            "\u0995\u09cb\u09a8\u09cb",
+            "\u09aa\u09c2\u09b0\u09cd\u09ac\u09aa\u09cd\u09b0\u09b8\u09cd\u09a4\u09c1\u09a4\u09bf"
+        ],
+        "title": "Rokibul-Hassan-Remon/ComputerScience-Engineering-Bangla",
+        "description": "Hi, I am Rokibul Hassan Remon. I graduated from Mawlana Bhashani Science and Technology University (MBSTU), Tangail, Bangladesh. I'm passionate about sharing knowledge and contributing to open-source learning.",
+        "repo": "https://github.com/Rokibul-Hassan-Remon/ComputerScience-Engineering-Bangla",
+        "forks_count": 6,
+        "language": null,
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/117553114?v=4",
+        "stars": 26,
+        "last_update": "2026-10-13 14:32:09"
     }
 ]
