@@ -55830,5 +55830,29 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "convolutional",
+            "neural",
+            "networks",
+            "https",
+            "://",
+            "github",
+            "signal",
+            "analysis",
+            "techniques",
+            "naive"
+        ],
+        "title": "taspinar/siml",
+        "description": "Machine Learning algorithms implemented from scratch",
+        "repo": "https://github.com/taspinar/siml",
+        "forks_count": 271,
+        "language": "Jupyter Notebook",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/4409108?v=4",
+        "stars": 540,
+        "last_update": "2026-12-14 06:54:36"
     }
 ]
