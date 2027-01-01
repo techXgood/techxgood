@@ -55921,5 +55921,62 @@
         "category": "environment",
         "image": "",
         "title": "geco-bern/ingestr"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "\u8fd0\u8425\u5546\u67e5\u8be2",
+            "\u540d\u5b57\u63a8\u65ad\u6027\u522b",
+            "\u624b\u673a\u53f7\u62bd\u53d6",
+            "\u8eab\u4efd\u8bc1\u62bd\u53d6",
+            "\u90ae\u7bb1\u62bd\u53d6",
+            "\u4e2d\u65e5\u6587\u4eba\u540d\u5e93",
+            "\u4e2d\u6587\u7f29\u5199\u5e93",
+            "\u62c6\u5b57\u8bcd\u5178",
+            "\u8bcd\u6c47\u60c5\u611f\u503c",
+            "\u505c\u7528\u8bcd"
+        ],
+        "title": "JuneYaooo/awesome-medical-ai",
+        "description": "A curated list of open-source medical and healthcare AI projects - LLMs, imaging, multi-agent systems, clinical software",
+        "repo": "https://github.com/JuneYaooo/awesome-medical-ai",
+        "forks_count": 22,
+        "language": null,
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/60815510?v=4",
+        "stars": 48,
+        "last_update": "2026-12-31 05:11:55"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "esp32",
+            "gpt",
+            "iot",
+            "llm",
+            "openai",
+            "robotics",
+            "stt",
+            "tts",
+            "voice-assistant",
+            "width",
+            "height",
+            "%\"><",
+            "span",
+            "style",
+            "vertical",
+            "highlights",
+            "###",
+            "video",
+            "demo"
+        ],
+        "title": "StarmoonAI/Starmoon",
+        "description": "A conversational, AI device + software framework for companionship, entertainment, education, healthcare, IoT applications, and DIY robotics. Built with Python, NextJS, Arduino, ESP32, LLMs (GPT-4o), Deepgram STT and Azure TTS \ud83e\udd16",
+        "repo": "https://github.com/StarmoonAI/Starmoon",
+        "forks_count": 62,
+        "language": "TypeScript",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/174815447?v=4",
+        "stars": 546,
+        "last_update": "2026-12-03 21:43:04"
     }
 ]
