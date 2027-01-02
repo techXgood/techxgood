@@ -56002,5 +56002,35 @@
         "image": "https://avatars.githubusercontent.com/u/796951?v=4",
         "stars": 359,
         "last_update": "2027-01-01 21:37:28"
+    },
+    {
+        "category": "tech",
+        "keywords": [
+            "artificial-intelligence",
+            "robocup",
+            "robocup-ssl",
+            "robotics-competition",
+            "soccer",
+            "university-project",
+            "fichier",
+            "est",
+            "disponible",
+            "racine",
+            "d\u00e9p\u00f4t",
+            "sous",
+            "nom",
+            "dual_launch",
+            "###",
+            "information"
+        ],
+        "title": "RoboCupULaval/StrategyAI",
+        "description": "Robocup ULaval's artificial intelligence software (team ULtron)",
+        "repo": "https://github.com/RoboCupULaval/StrategyAI",
+        "forks_count": 22,
+        "language": "Python",
+        "website": null,
+        "image": "https://avatars.githubusercontent.com/u/4028216?v=4",
+        "stars": 27,
+        "last_update": "2026-12-26 21:09:38"
     }
 ]
